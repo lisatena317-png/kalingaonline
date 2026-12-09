@@ -1,0 +1,4 @@
+{
+  "outputDirectory": "public",
+  "functions": { "api/verify.js": { "maxDuration": 60 } }
+}
